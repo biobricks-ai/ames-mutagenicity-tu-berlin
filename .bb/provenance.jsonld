@@ -1,0 +1,23 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "prov:Entity",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks.ai Agentic Builder",
+    "prov:startedAtTime": "2026-01-29T00:00:00Z"
+  },
+  "prov:wasDerivedFrom": {
+    "@type": "prov:Entity",
+    "schema:url": "https://doc.ml.tu-berlin.de/toxbenchmark/Mutagenicity_N6512.csv",
+    "schema:name": "Benchmark dataset for in silico prediction of Ames mutagenicity (Hansen et al., 2009)",
+    "dcterms:publisher": "Technische Universität Berlin",
+    "dcterms:issued": "2009",
+    "schema:citation": "Hansen, K., Mika, S., Schroeter, T., Sutter, A., ter Laak, A., Steger-Hartmann, T., Heinrich, N., & Müller, K. R. (2009). Benchmark dataset for in silico prediction of Ames mutagenicity. Journal of Medicinal Chemistry, 52(21), 6573–6585.",
+    "dcterms:accessRights": "Public Research Use"
+  },
+  "prov:generatedAtTime": "2026-01-29T00:00:00Z"
+}

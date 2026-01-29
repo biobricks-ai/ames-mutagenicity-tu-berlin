@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: a873340e08d66206157a87aec14614d6
+      size: 414
+    outs:
+    - path: download/Mutagenicity_N6512.csv
+      hash: md5
+      md5: 27985445fc3af3d4351dffc3f37263b4
+      size: 1676551
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/Mutagenicity_N6512.csv
+      hash: md5
+      md5: 27985445fc3af3d4351dffc3f37263b4
+      size: 1676551
+    - path: stages/02_build.py
+      hash: md5
+      md5: 9dbcc0dc77647afca01abfc277fd5c68
+      size: 565
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: f89bf6250e4efe0b6f217d77a6116c2f
+      size: 320269

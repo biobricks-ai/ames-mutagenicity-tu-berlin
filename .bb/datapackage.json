@@ -1,0 +1,57 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "CAS_NO",
+          "titles": "CAS Registry Number",
+          "dc:description": "Chemical Abstracts Service Registry Number",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000446"
+        },
+        {
+          "name": "Source",
+          "titles": "Data Source",
+          "dc:description": "The original source dataset identifier (e.g., Hansen et al.)",
+          "datatype": "string"
+        },
+        {
+          "name": "Activity",
+          "titles": "Ames Mutagenicity",
+          "dc:description": "Mutagenicity classification (1 = mutagenic, 0 = non-mutagenic)",
+          "datatype": "integer",
+          "propertyUrl": "http://purl.obolibrary.org/obo/MI_0800"
+        },
+        {
+          "name": "Steroid",
+          "titles": "Steroid Indicator",
+          "dc:description": "Indicates if the compound is a steroid (1) or not (0)",
+          "datatype": "integer"
+        },
+        {
+          "name": "WDI",
+          "titles": "WDI ID",
+          "dc:description": "World Drug Index identifier if available",
+          "datatype": "string"
+        },
+        {
+          "name": "Canonical_Smiles",
+          "titles": "Canonical SMILES",
+          "dc:description": "Canonical Simplified Molecular Input Line Entry System (SMILES) string",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "REFERENCE",
+          "titles": "Reference",
+          "dc:description": "Literature reference for the data point",
+          "datatype": "string"
+        }
+      ],
+      "aboutUrl": "{Canonical_Smiles}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}
