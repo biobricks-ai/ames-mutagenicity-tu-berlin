@@ -1,0 +1,45 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/ames-mutagenicity-tu-berlin",
+  "dcterms:title": "Benchmark Data Set for in Silico Prediction of Ames Mutagenicity (Hansen et al. 2009, TU Berlin)",
+  "dcterms:description": "The TU Berlin Ames mutagenicity benchmark (Mutagenicity_N6512.csv), 6,512 compounds with binary Ames mutagenicity labels, CAS numbers and SMILES, published with Hansen et al. 2009, J. Chem. Inf. Model. The brick downloads the CSV from https://doc.ml.tu-berlin.de/toxbenchmark/ and converts it to parquet.",
+  "dcterms:license": "NOASSERTION",
+  "biobricks:licenseName": "No license stated (citation requested)",
+  "biobricks:licenseClass": "unknown",
+  "biobricks:merckCommercialUse": "prohibited",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "https://doc.ml.tu-berlin.de/toxbenchmark/",
+      "quote": "If you use this data set for publications please cite our paper: Katja Hansen, Sebastian Mika, Timon Schroeter, Andreas Sutter, Antonius ter Laak, Thomas Steger-Hartmann, Nikolaus Heinrich, Klaus-Robert Muller (no license or terms-of-use statement present on the page).",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"https://doc.ml.tu-berlin.de/toxbenchmark/Mutagenicity_N6512.csv\"",
+      "confidence": "high"
+    },
+    {
+      "source": ".bb/brick.jsonld",
+      "quote": "\"dcterms:license\": \"http://creativecommons.org/licenses/by/4.0/\"",
+      "confidence": "low"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by the BioBricks licensing-provenance annotation agent (Claude). The download stage fetches Mutagenicity_N6512.csv from the TU Berlin toxbenchmark page. The authoritative source page (https://doc.ml.tu-berlin.de/toxbenchmark/) states only 'If you use this data set for publications please cite our paper' and carries no license or terms-of-use statement. WARNING: the existing .bb/brick.jsonld (written by the 'BioBricks.ai Agentic Builder') asserts CC BY 4.0, but that claim is NOT supported by any statement on the source page and appears fabricated; it should not be relied upon. Absent an explicit license the data is treated as UNSTATED/unknown and commercial use as prohibited. Human should either obtain permission from the authors (contact listed on the page) or verify a real license before treating this as redistributable.",
+  "dcterms:creator": "Katja Hansen, Sebastian Mika, Timon Schroeter, Andreas Sutter, Antonius ter Laak, Thomas Steger-Hartmann, Nikolaus Heinrich, Klaus-Robert Muller",
+  "dcterms:publisher": "Technische Universitat Berlin",
+  "dcterms:bibliographicCitation": "Hansen, K., Mika, S., Schroeter, T., Sutter, A., ter Laak, A., Steger-Hartmann, T., Heinrich, N., & Muller, K. R. (2009). Benchmark data set for in silico prediction of Ames mutagenicity. Journal of Chemical Information and Modeling, 49(9), 2077-2081.",
+  "dcterms:identifier": "https://doc.ml.tu-berlin.de/toxbenchmark/",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://doc.ml.tu-berlin.de/toxbenchmark/",
+      "dcterms:title": "Benchmark Data Set for in Silico Prediction of Ames Mutagenicity (Hansen et al. 2009)",
+      "dcterms:license": "NOASSERTION",
+      "dcat:downloadURL": "https://doc.ml.tu-berlin.de/toxbenchmark/Mutagenicity_N6512.csv",
+      "dcat:landingPage": "https://doc.ml.tu-berlin.de/toxbenchmark/",
+      "dcterms:publisher": "Technische Universitat Berlin"
+    }
+  ]
+}
